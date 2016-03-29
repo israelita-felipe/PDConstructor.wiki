@@ -1,4 +1,4 @@
-## Desenvolvimento
+###Desenvolvimento
 
 Bruno Barros
 * Programador
@@ -12,6 +12,6 @@ Juan Augusto Victor
 * Programador
 * Tester
 
-## Cliente
+###Cliente
 
 Tiago Buarque - UFRPE/UAG
