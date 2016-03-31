@@ -9,6 +9,7 @@ Israel Felipe de Lima Araújo Silva
 * Tester
 
 Juan Augusto Victor
+* Gerente de Projeto
 * Programador
 * Tester
 
