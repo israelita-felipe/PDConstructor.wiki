@@ -16,3 +16,5 @@ Juan Augusto Victor
 ###Cliente
 
 Tiago Buarque - UFRPE/UAG
+
+Detalhes completos em: [Documentos](https://github.com/israelita-felipe/PDConstructor/wiki/Documentos)
