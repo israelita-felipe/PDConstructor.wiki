@@ -1,1 +1,1 @@
-# Testes
+Página de acompanhamento das atividades do projeto.
