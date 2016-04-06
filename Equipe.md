@@ -7,5 +7,3 @@ Mostra as experiências e papeis de cada membro da equipe, visando o projeto atu
 ## Cliente
 
 Tiago Buarque - UFRPE/UAG
-
-Detalhes completos em: [Documentos](https://github.com/israelita-felipe/PDConstructor/wiki/Documentos)
