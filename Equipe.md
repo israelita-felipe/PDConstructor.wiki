@@ -1,19 +1,10 @@
-###Desenvolvimento
+## Matriz de competências
 
-Bruno Barros
-* Programador
-* Tester
+Mostra as experiências e papeis de cada membro da equipe, visando o projeto atual.
 
-Israel Felipe de Lima Araújo Silva
-* Programador
-* Tester
+[Documento completo](https://docs.google.com/spreadsheets/d/1HDhsR0RfKBn5P8OMOKaPZ9aNZsWYlnc2-1wVXQtDofw/edit?usp=sharing)
 
-Juan Augusto Victor
-* Gerente de Projeto
-* Programador
-* Tester
-
-###Cliente
+## Cliente
 
 Tiago Buarque - UFRPE/UAG
 
