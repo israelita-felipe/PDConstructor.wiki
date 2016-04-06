@@ -1,3 +1,10 @@
+
+## Documento de Visão
+
+Tem como objetivo demostrar de maneira clara e alto nível o sistema e suas funcionalidades
+
+[Documento completo](https://docs.google.com/document/d/1XOz5SOIqVu1vvL1l8Uoz3fZ__WWF5A3XItwY6Tp8yRc/edit?usp=sharing)
+
 ## Técnicas
 **Conversas com cliente**  
 **Observação direta**
@@ -19,5 +26,3 @@
 
 **Escravo**
 * Classificar a base projetada
-
-Detalhes completos em: [Documentos](https://github.com/israelita-felipe/PDConstructor/wiki/Documentos)
