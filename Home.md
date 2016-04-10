@@ -11,4 +11,3 @@ Tipos de entrada:
 
 Saída
 * Base em SGBD
-* Formatos para importação em outros sistemas
