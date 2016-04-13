@@ -1,1 +1,29 @@
-Página de acompanhamento das atividades do projeto.
+# Pivoltaltracker
+### Acompanhamento de Estória de Usuário e Testes de Aceitação
+<https://www.pivotaltracker.com/n/projects/1569693>
+
+# Protótipo de Interface
+
+#### Visão inicial do Supervisor
+![Supervisor](https://github.com/israelita-felipe/PDConstructor/blob/master/01.png) 
+***
+#### Criação de nova base
+![Criar nova base](https://github.com/israelita-felipe/PDConstructor/blob/master/02.png) 
+***
+#### Visão inicial do Escravo
+![Escravo](https://github.com/israelita-felipe/PDConstructor/blob/master/03.png)
+***
+#### Texto de descrição exibido no início de uma classificação de base
+![Descrição de classificação](https://github.com/israelita-felipe/PDConstructor/blob/master/04.png)
+***
+#### Classificação de texto
+![Classificação de texto](https://github.com/israelita-felipe/PDConstructor/blob/master/05.png)
+***
+#### Classificação de áudio
+![Classificação de áudio](https://github.com/israelita-felipe/PDConstructor/blob/master/06.png)
+***
+#### Classificação de imagem
+![Classificação de imagem](https://github.com/israelita-felipe/PDConstructor/blob/master/07.png) 
+***
+#### Classificação de vídeo
+![Classificação de vídeo](https://github.com/israelita-felipe/PDConstructor/blob/master/08.png)
