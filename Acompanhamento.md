@@ -27,3 +27,10 @@
 ***
 #### Classificação de vídeo
 ![Classificação de vídeo](https://github.com/israelita-felipe/PDConstructor/blob/master/08.png)
+
+# Arquitetura
+
+## Modelagem do Banco de Dados
+
+### Modelagem de classificação de texto
+![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/base_texto.png)
