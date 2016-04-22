@@ -32,5 +32,5 @@
 
 ## Modelagem do Banco de Dados
 
-### Modelagem de classificação de texto
+### Modelagem de classificação de texto e imagem
 ![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/PDCONSTRUCTOR.png)
