@@ -33,4 +33,4 @@
 ## Modelagem do Banco de Dados
 
 ### Modelagem de classificação de texto
-![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/base_texto.png)
+![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/PDCONSTRUCTOR.png)
