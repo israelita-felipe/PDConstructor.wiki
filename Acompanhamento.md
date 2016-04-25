@@ -30,6 +30,10 @@
 
 # Arquitetura
 
+## Modelo de Visão Física
+
+![Visão Física](https://github.com/israelita-felipe/PDConstructor/blob/master/Arquitetura/Diagrama%20de%20Visao%20Fisica/fisao-fisica.png)
+
 ## Modelagem do Banco de Dados
 
 ### Modelagem de classificação de texto e imagem
