@@ -30,6 +30,11 @@
 
 # Arquitetura
 
+O estilo arquitetural adotado para o desenvolvimento do PDConstructor foi o Layers (Camadas), com uma forte tendência ao MVC, evidenciado pelo diagrama de pacotes, possibilitando uma fácil migração de plataforma ou criação de módulos para vários dispositivos.
+
+## Diagrama de Pacotes
+![Diagrama de Pacotes](https://github.com/israelita-felipe/PDConstructor/blob/master/Arquitetura/Diagrama%20de%20Pacotes/Pacotes.png)
+
 ## Modelo de Visão Física
 
 ![Visão Física](https://github.com/israelita-felipe/PDConstructor/blob/master/Arquitetura/Diagrama%20de%20Visao%20Fisica/fisao-fisica.png)
