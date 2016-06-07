@@ -45,4 +45,4 @@ O estilo arquitetural adotado para o desenvolvimento do PDConstructor foi o Laye
 ## Modelagem do Banco de Dados
 
 ### Modelagem de classificação de texto e imagem
-![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/PDCONSTRUCTOR.png)
+![Modelagem Classificação de Texto](https://github.com/israelita-felipe/PDConstructor/blob/master/banco/PDCONSTRUCTOR_07_06_2016.png)
